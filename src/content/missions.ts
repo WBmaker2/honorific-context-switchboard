@@ -3,7 +3,6 @@
 import type {
   HonorificMission,
   KoreanExpression,
-  MissionId,
 } from "../domain/types";
 
 export const expressions: Readonly<Record<string, KoreanExpression>> = {
@@ -494,6 +493,3 @@ export const missions: readonly HonorificMission[] = [
     ],
   },
 ];
-
-export const missionIndexById: Readonly<Record<MissionId, number>> =
-  Object.fromEntries(missions.map((mission, index) => [mission.id, index]));

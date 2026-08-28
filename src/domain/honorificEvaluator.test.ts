@@ -226,9 +226,14 @@ describe("불변성", () => {
     const expression = Object.freeze({ ...expressionById("team-awkward") });
     const before = JSON.stringify(expression);
     const evaluation = evaluateContext(mission, expression);
-    evaluation.evidenceKeys.push?.("tampered");
     expect(JSON.stringify(expression)).toBe(before);
-    expect(evaluation.fit).toBe("possible-but-awkward");
+    expect(evaluation.evidenceKeys).toEqual([
+      "evidence.relation.peer-group",
+      "evidence.setting.group-work",
+      "evidence.goal.request",
+      "evidence.fit.awkward",
+      "evidence.tag.ending-formal-question",
+    ]);
   });
 });
 

@@ -5,7 +5,6 @@ import type {
   HonorificMission,
   KoreanExpression,
 } from "../domain/types";
-import { evidenceCatalog } from "./evidenceCatalog";
 
 export interface HonorificContent {
   readonly missions: readonly HonorificMission[];
