@@ -1,0 +1,46 @@
+/* 필수 다음 행동 두 개(상황에 대어 보기 · 수정 표현 확인)에만 쓰는 맥박 효과.
+   축소 모션에서는 제거하고 3px 고정 외곽선으로 대체한다(계획 §10). */
+
+@keyframes gi-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(29, 78, 216, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(29, 78, 216, 0);
+  }
+}
+
+.gi-pulse {
+  animation: gi-pulse 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .gi-pulse {
+    animation: none;
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+}
+
+/* 화면 내 "움직임 줄이기" 스위치가 켜진 경우(OS 설정과 무관). */
+.force-reduced-motion *,
+.force-reduced-motion *::before,
+.force-reduced-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.force-reduced-motion .gi-pulse {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
