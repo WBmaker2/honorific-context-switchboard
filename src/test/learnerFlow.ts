@@ -72,10 +72,7 @@ export async function doRepair(
   await user.click(screen.getByRole("button", { name: option.chosenBlock }));
 }
 
-export async function finishMission(
-  user: UserEvent,
-  _missionIndex: number,
-): Promise<void> {
+export async function finishMission(user: UserEvent): Promise<void> {
   await user.click(screen.getByRole("button", { name: "수정 표현 확인" }));
   await user.click(screen.getByRole("button", { name: "기록 남기기" }));
 }
@@ -90,7 +87,7 @@ export async function completeCurrentMission(
   await chooseCompare(user, missionIndex);
   await classifyFits(user, missionIndex);
   await doRepair(user, missionIndex, opts.repairOptionIndex ?? 0);
-  await finishMission(user, missionIndex);
+  await finishMission(user);
 }
 
 export async function completeAllMissions(

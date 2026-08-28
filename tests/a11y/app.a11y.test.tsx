@@ -61,7 +61,7 @@ describe("전 화면 자동 접근성", () => {
       await expectNoSeriousViolations(`적합성 판단 ${index + 1}`);
       await doRepair(user, index);
       await expectNoSeriousViolations(`수정판 ${index + 1}`);
-      await finishMission(user, index);
+      await finishMission(user);
     }
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
