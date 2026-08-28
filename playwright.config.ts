@@ -2,6 +2,9 @@ import { defineConfig, devices } from "@playwright/test";
 
 const PAGES_BASE = "/honorific-context-switchboard/";
 
+// E2E_BASE_URL로 공개 배포 URL을 직접 검사할 수 있다.
+const baseURL = process.env.E2E_BASE_URL ?? `http://localhost:4173${PAGES_BASE}`;
+
 export default defineConfig({
   testDir: "e2e",
   fullyParallel: true,
@@ -9,7 +12,7 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? "github" : "list",
   use: {
-    baseURL: `http://localhost:4173${PAGES_BASE}`,
+    baseURL,
     trace: "on-first-retry",
   },
   projects: [
