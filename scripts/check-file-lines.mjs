@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, relative } from "node:path";
 
 // src와 tests(+e2e)의 TS·TSX·CSS 파일은 500줄 미만이어야 한다.
@@ -24,7 +24,9 @@ function walk(dir) {
 }
 
 for (const root of ROOTS) {
-  walk(root);
+  if (existsSync(root)) {
+    walk(root);
+  }
 }
 
 if (offenders.length > 0) {
