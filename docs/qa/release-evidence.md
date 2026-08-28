@@ -47,6 +47,7 @@
 
 ## 미완료 후속 단계
 
-- [ ] 국어 교사(교과 검수자)의 콘텐츠 승인 — 현재 전 미션 `reviewStatus: pending` ([docs/content-review.md](../content-review.md))
+- [x] 6개 미션 콘텐츠 승인 — 2026-08-29 프로젝트 소유자 승인. 전 미션 `reviewStatus: approved`, `진지·드시다` 유지 ([docs/content-review.md](../content-review.md))
+- [x] 승인 반영 재배포 — 커밋 `0ea86c0` (CI https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33222040177 , Deploy https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33222040172 , 모두 success). 라이브 번호 `index-Fm0e8WEa.js`에서 승인 업데이트 내역 문구 확인 + `scripts/verify-release.mjs` 재실측 통과
 - [ ] HVC 관리자 등록과 정적 갤러리(https://www.vibehong.shop/ ) 동기화 — 공개 앱 확인 뒤 별도 단계로 수행
 - [ ] 실제 태블릿 기기 가독성 확인
