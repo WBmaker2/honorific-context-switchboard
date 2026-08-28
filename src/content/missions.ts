@@ -204,7 +204,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["teacher-valid-1", "teacher-valid-2"],
     sourceNote:
       "국어 교과 의사소통 활동을 참고해 자체 제작한 고정 장면. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "공손한 말은 무섭거나 낮은 뜻이 아니에요. 교실에서 선생님께 부탁할 때 쓰는 상황의 말투예요.",
     relationChoices: ["teacher", "friend", "neighbor-adult"],
@@ -256,7 +256,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["friend-valid-1", "friend-valid-2"],
     sourceNote:
       "친한 사이 대화 장면을 자체 제작한 고정 장면. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "친구에게 공식적인 말을 쓰면 거리가 생겨 보여요. 친구와 어른을 값으로 나누는 게 아니라 상황의 격식을 고르는 일이에요.",
     relationChoices: ["friend", "teacher", "peer-group"],
@@ -308,7 +308,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["neighbor-valid-1", "neighbor-valid-2"],
     sourceNote:
       "동네 인사·질문 장면을 자체 제작한 고정 장면. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "처음 만나거나 부탁하는 어른께는 조심스러운 끝맺음이 어울려요. 어른이라는 이유가 아니라 상황에 어울리는 표현을 고르는 거예요.",
     relationChoices: ["neighbor-adult", "friend", "family-adult"],
@@ -356,7 +356,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["announcement-valid-1", "announcement-valid-2"],
     sourceNote:
       "학교 방송 안내 장면을 자체 제작한 고정 장면. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "방송은 보이지 않는 여러 사람을 위한 자리예요. 친구에게 하는 말투와는 격식이 달라요.",
     relationChoices: ["public-audience", "friend", "peer-group"],
@@ -408,7 +408,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["grandparent-valid-1", "grandparent-valid-2"],
     sourceNote:
       "가족 대화 장면. 진지·드시다 등 가정·지역·세대별 차이가 있는 어휘를 포함하므로 docs/content-review.md 승인 필요. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "식사하셨어요, 진지 드셨어요 같은 높임 말은 어른을 높이는 마음을 나타내요. 가정과 지역에 따라 쓰는 낱말이 달라도 괜찮아요.",
     relationChoices: ["family-adult", "teacher", "neighbor-adult"],
@@ -456,7 +456,7 @@ export const missions: readonly HonorificMission[] = [
     validExpressionIds: ["team-valid-1", "team-valid-2"],
     sourceNote:
       "모둠 활동 협력 장면을 자체 제작한 고정 장면. 교사 검수 대기(pending).",
-    reviewStatus: "pending",
+    reviewStatus: "approved",
     misconceptionGuard:
       "부탁은 상대가 해도 되는지 묻는 말이에요. 명령은 같은 뜻이라도 부탁이 아니게 만들어요.",
     relationChoices: ["peer-group", "public-audience", "family-adult"],

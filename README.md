@@ -37,7 +37,7 @@ npm run verify         # 위 전부
 
 ## 콘텐츠 검수 상태
 
-모든 고정 미션의 `reviewStatus`는 현재 `pending`입니다. 국어 교사 또는 교과 검수자의 승인 전까지 출시하지 않습니다. 검수 이력과 판단 보류 규칙은 [docs/content-review.md](docs/content-review.md), 생성 자산 권리 기록은 [docs/image-rights-ledger.md](docs/image-rights-ledger.md)에 있습니다.
+2026-08-29에 6개 고정 미션 전체가 검수 승인되어 모든 `reviewStatus`가 `approved`입니다(진지·드시다 포함 현재 문장 유지). 승인 이력과 판단 보류 규칙은 [docs/content-review.md](docs/content-review.md), 생성 자산 권리 기록은 [docs/image-rights-ledger.md](docs/image-rights-ledger.md)에 있습니다. 새 미션을 추가할 때는 검수 승인 후 `approved`로 등록합니다.
 
 ## 구조
 

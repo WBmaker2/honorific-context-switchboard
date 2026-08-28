@@ -83,9 +83,10 @@ describe("고정 미션 콘텐츠", () => {
     }
   });
 
-  it("구현 초기의 모든 미션은 교사 검수 대기(pending) 상태다", () => {
+  it("모든 미션은 교과 검수 승인(approved) 상태로만 배포된다", () => {
+    // 2026-08-29 검수 승인(진지·드시다 유지 포함). 새 미션 추가 시 승인 후 approved로 넣는다.
     for (const mission of missions) {
-      expect(mission.reviewStatus).toBe("pending");
+      expect(mission.reviewStatus).toBe("approved");
     }
   });
 
