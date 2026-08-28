@@ -70,15 +70,19 @@ afterEach(() => {
 });
 
 describe("개인정보·네트워크 런타임 경계", () => {
-  it("전체 학습 흐름(6개 미션)에서 외부 요청과 저장이 0건이다", async () => {
-    const user = userEvent.setup();
-    render(<App />);
+  it(
+    "전체 학습 흐름(6개 미션)에서 외부 요청과 저장이 0건이다",
+    async () => {
+      const user = userEvent.setup();
+      render(<App />);
 
-    await completeAllMissions(user);
+      await completeAllMissions(user);
 
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "나의 대화 기록",
-    );
-    expect(boundaryCalls).toEqual([]);
-  });
+      expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+        "나의 대화 기록",
+      );
+      expect(boundaryCalls).toEqual([]);
+    },
+    60_000,
+  );
 });

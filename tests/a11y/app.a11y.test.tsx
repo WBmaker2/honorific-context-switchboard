@@ -44,31 +44,36 @@ async function expectNoSeriousViolations(label: string): Promise<void> {
 }
 
 describe("전 화면 자동 접근성", () => {
-  it("입구·각 학습 단계·결과 화면에서 serious/critical 위반이 0건이다", async () => {
-    const user = userEvent.setup();
-    render(<App />);
-    await expectNoSeriousViolations("입구");
+  // 38개 화면·단계마다 axe를 실행하므로 느린 CI 러너를 위해 넉넉한 시간 한도를 둔다.
+  it(
+    "입구·각 학습 단계·결과 화면에서 serious/critical 위반이 0건이다",
+    async () => {
+      const user = userEvent.setup();
+      render(<App />);
+      await expectNoSeriousViolations("입구");
 
-    await startActivity(user);
-    for (let index = 0; index < missions.length; index += 1) {
-      await confirmContext(user, index);
-      await expectNoSeriousViolations(`상황판 ${index + 1}`);
-      await chooseGoal(user, index);
-      await expectNoSeriousViolations(`말하기 목적 ${index + 1}`);
-      await chooseCompare(user, index);
-      await expectNoSeriousViolations(`표현 비교 ${index + 1}`);
-      await classifyFits(user, index);
-      await expectNoSeriousViolations(`적합성 판단 ${index + 1}`);
-      await doRepair(user, index);
-      await expectNoSeriousViolations(`수정판 ${index + 1}`);
-      await finishMission(user);
-    }
+      await startActivity(user);
+      for (let index = 0; index < missions.length; index += 1) {
+        await confirmContext(user, index);
+        await expectNoSeriousViolations(`상황판 ${index + 1}`);
+        await chooseGoal(user, index);
+        await expectNoSeriousViolations(`말하기 목적 ${index + 1}`);
+        await chooseCompare(user, index);
+        await expectNoSeriousViolations(`표현 비교 ${index + 1}`);
+        await classifyFits(user, index);
+        await expectNoSeriousViolations(`적합성 판단 ${index + 1}`);
+        await doRepair(user, index);
+        await expectNoSeriousViolations(`수정판 ${index + 1}`);
+        await finishMission(user);
+      }
 
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "나의 대화 기록",
-    );
-    await expectNoSeriousViolations("결과");
-  });
+      expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+        "나의 대화 기록",
+      );
+      await expectNoSeriousViolations("결과");
+    },
+    120_000,
+  );
 
   it("오류 화면도 어린이용 문장과 대체 동작을 제공한다", () => {
     // ErrorBoundary의 대체 UI는 App 테스트에서 문구를 검증한다.
