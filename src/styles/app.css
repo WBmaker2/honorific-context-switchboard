@@ -302,6 +302,12 @@
   padding: 0.0625rem 0.5rem;
 }
 
+.chip__hint {
+  color: var(--color-ink-soft);
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
 /* ── 표현 비교 카드 ───────────────────────────────────── */
 .compare-board {
   display: grid;

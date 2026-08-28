@@ -95,7 +95,7 @@ export function evaluateRelationChoice(
     correct,
     evidenceKeys: [
       `evidence.relation.${mission.relation}`,
-      ...(correct ? [] : ["evidence.compare.retry"]),
+      ...(correct ? [] : ["evidence.choice.retry"]),
     ],
   };
 }
@@ -109,7 +109,7 @@ export function evaluateSettingChoice(
     correct,
     evidenceKeys: [
       `evidence.setting.${mission.setting}`,
-      ...(correct ? [] : ["evidence.compare.retry"]),
+      ...(correct ? [] : ["evidence.choice.retry"]),
     ],
   };
 }

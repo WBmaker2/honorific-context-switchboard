@@ -35,6 +35,7 @@ export const evidenceCatalog: Readonly<Record<string, string>> = {
   "evidence.hold.not-reviewed":
     "이 표현은 이 상황에 대해 아직 판단하지 않아요. 검수된 표현만 살펴봐요.",
   "evidence.compare.retry": "두 문장을 다시 나란히 읽어 볼까요?",
+  "evidence.choice.retry": "이 상황의 정보를 다시 확인하고 골라 볼까요?",
 
   // 수정
   "evidence.repair.done":
