@@ -15,6 +15,8 @@
 
 비고: 최초 워크플로 실행은 `GITHUB_TOKEN`이 최초 Pages 사이트 생성을 할 수 없어 실패했고, 사용자 토큰으로 `POST /repos/.../pages -f build_type=workflow`로 사이트를 생성한 뒤 동일 실행을 재실행해 성공했다. 이후 push부터는 워크플로가 자동 배포한다.
 
+최종 상태(커밋 `6226861`): CI(테스트 104건+검사 전체)와 Deploy 워크플로 모두 success — https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33220322088 , https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33220322016 . 참고: CI 첫 실행은 38회 axe 검사를 수행하는 접근성 테스트가 러너 기본 5초 한도를 초과해 실패했고, 해당 테스트의 시간 한도를 넉넉히 늘려 해결했다.
+
 ## 로컬 검증 (배포 전)
 
 - `npm run verify` 전체 통과: lint · typecheck · 테스트 104건 · test:a11y · check:lines · build · test:release 5건 · test:e2e 24건 — 실패 0건
