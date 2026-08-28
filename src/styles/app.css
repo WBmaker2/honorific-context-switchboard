@@ -184,6 +184,7 @@
 
 .progress__missions {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.375rem;
   list-style: none;
   margin: 0;
