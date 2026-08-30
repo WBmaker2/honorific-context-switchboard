@@ -6,6 +6,11 @@ export interface UpdateHistoryEntry {
 
 export const updateHistory: readonly UpdateHistoryEntry[] = [
   {
+    date: "2026-08-30",
+    description:
+      "첫 화면과 학습 화면을 다시 구성해 목표·진행·선택·피드백·다음 행동이 더 잘 보이게 했어요.",
+  },
+  {
     date: "2026-08-29",
     description:
       "교과 검수 승인을 반영했어요. 여섯 미션의 검수 상태가 approved가 되었어요.",

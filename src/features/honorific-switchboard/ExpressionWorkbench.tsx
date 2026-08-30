@@ -1,6 +1,7 @@
 import type { Dispatch } from "react";
 import type { SessionAction, SessionState } from "../../app/sessionReducer";
 import { ProgressSteps } from "../../components/ProgressSteps";
+import { missionTitles } from "../../content/labels";
 import { missions } from "../../content/missions";
 import { AlternativesStep } from "./steps/AlternativesStep";
 import { CompareStep } from "./steps/CompareStep";
@@ -21,14 +22,25 @@ export function ExpressionWorkbench({ state, dispatch }: ExpressionWorkbenchProp
   const stepProps = { mission, missionIndex: state.missionIndex, record, dispatch };
 
   return (
-    <section aria-label="학습 화면">
+    <section className="workbench" aria-label="학습 화면">
+      <div className="workbench__context">
+        <div>
+          <p className="eyebrow">지금 살펴보는 상황</p>
+          <p className="workbench__context-title">{missionTitles[mission.id]}</p>
+        </div>
+        <span className="workbench__context-count">
+          {state.missionIndex + 1} / {missions.length} 미션
+        </span>
+      </div>
       <ProgressSteps missionIndex={state.missionIndex} step={state.step} />
-      {state.step === "CONTEXT" && <ContextStep {...stepProps} />}
-      {state.step === "GOAL" && <GoalStep {...stepProps} />}
-      {state.step === "COMPARE" && <CompareStep {...stepProps} />}
-      {state.step === "FIT" && <FitStep {...stepProps} />}
-      {state.step === "REPAIR" && <RepairStep {...stepProps} />}
-      {state.step === "ALTERNATIVES" && <AlternativesStep {...stepProps} />}
+      <div className="workbench__content">
+        {state.step === "CONTEXT" && <ContextStep {...stepProps} />}
+        {state.step === "GOAL" && <GoalStep {...stepProps} />}
+        {state.step === "COMPARE" && <CompareStep {...stepProps} />}
+        {state.step === "FIT" && <FitStep {...stepProps} />}
+        {state.step === "REPAIR" && <RepairStep {...stepProps} />}
+        {state.step === "ALTERNATIVES" && <AlternativesStep {...stepProps} />}
+      </div>
     </section>
   );
 }

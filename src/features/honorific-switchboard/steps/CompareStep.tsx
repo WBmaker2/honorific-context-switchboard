@@ -34,9 +34,11 @@ export function CompareStep({
       <p className="step-instruction">두 문장을 나란히 읽어 보세요.</p>
       <div className="compare-board">
         <article className="speech-card">
+          <span className="speech-card__label">표현 A · 자연스러운 말</span>
           <p className="speech-card__text">{natural.text}</p>
         </article>
         <article className="speech-card">
+          <span className="speech-card__label">표현 B · 살펴볼 말</span>
           <p className="speech-card__text">{awkward.text}</p>
         </article>
       </div>

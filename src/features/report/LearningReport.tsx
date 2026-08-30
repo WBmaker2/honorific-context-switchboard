@@ -25,13 +25,15 @@ interface LearningReportProps {
 export function LearningReport({ state, onRestart }: LearningReportProps) {
   return (
     <section className="report" aria-label="대화 기록">
-      <p className="report__notice">
-        이 기록은 점수나 순위가 아니라, 무엇을 근거로 판단하고 어떻게 고쳤는지
-        모아 본 거예요.
-      </p>
-      <p className="report__notice">
-        기록은 저장하지 않아요. 새로고침하면 사라져요. 남겨 두려면 인쇄해 주세요.
-      </p>
+      <div className="report__intro">
+        <p className="report__notice">
+          이 기록은 점수나 순위가 아니라, 무엇을 근거로 판단하고 어떻게 고쳤는지
+          모아 본 거예요.
+        </p>
+        <p className="report__notice">
+          기록은 저장하지 않아요. 새로고침하면 사라져요. 남겨 두려면 인쇄해 주세요.
+        </p>
+      </div>
       {missions.map((mission, index) => {
         const record = state.responses[mission.id];
         const focus = listFocusExpressions(mission, expressions);

@@ -18,6 +18,18 @@ function headingText(step: string, missionIndex: number): string {
   return `${missionIndex + 1}번 미션 — ${missionTitles[mission.id]}`;
 }
 
+function pageKicker(step: string): string {
+  if (step === "INTRO") return "상황을 읽고 표현을 골라요";
+  if (step === "REPORT") return "배운 것을 다시 살펴봐요";
+  return "한 번에 하나씩 생각해요";
+}
+
+function pageStatus(step: string): string {
+  if (step === "INTRO") return "여섯 미션 · 저장하지 않음";
+  if (step === "REPORT") return "나의 학습 기록";
+  return "학습 진행 중";
+}
+
 export default function App() {
   const [state, dispatch] = useReducer(
     sessionReducer,
@@ -40,8 +52,17 @@ export default function App() {
   return (
     <ErrorBoundary>
       <div className="app-shell">
+        <a className="skip-link" href="#main-content">
+          본문으로 건너뛰기
+        </a>
         <header className="app-header no-print">
-          <p className="app-header__title">말높임 상황 조정실</p>
+          <div className="app-header__brand">
+            <span className="brand-mark" aria-hidden="true" />
+            <div className="app-header__title-wrap">
+              <p className="app-header__eyebrow">말하기를 함께 배우는 시간</p>
+              <p className="app-header__title">말높임 상황 조정실</p>
+            </div>
+          </div>
           <div className="app-header__tools">
             <AccessibilityToolbar />
             <UpdateHistoryButton />
@@ -56,10 +77,16 @@ export default function App() {
             )}
           </div>
         </header>
-        <main className="app-main">
-          <h1 ref={mainHeadingRef} tabIndex={-1} className="app-heading">
-            {headingText(state.step, state.missionIndex)}
-          </h1>
+        <main id="main-content" className="app-main">
+          <div className="app-main__intro">
+            <div>
+              <p className="app-kicker">{pageKicker(state.step)}</p>
+              <h1 ref={mainHeadingRef} tabIndex={-1} className="app-heading">
+                {headingText(state.step, state.missionIndex)}
+              </h1>
+            </div>
+            <p className="app-main__status">{pageStatus(state.step)}</p>
+          </div>
           {state.step === "INTRO" && (
             <EntranceScreen onStart={() => dispatch({ type: "START" })} />
           )}

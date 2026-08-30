@@ -1,0 +1,113 @@
+/* 학습 결과 기록. */
+
+.report {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.report__intro {
+  padding: var(--space-5);
+  border: 1px solid #86efac;
+  border-radius: var(--radius);
+  background: var(--color-accent-soft);
+}
+
+.report__notice {
+  margin: 0;
+  color: #14532d;
+}
+
+.report__notice + .report__notice {
+  margin-top: var(--space-2);
+}
+
+.report__mission {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.report__mission > h2 {
+  margin: 0 0 var(--space-2);
+  color: var(--color-ink);
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.report__mission > p {
+  margin: 0 0 var(--space-5);
+  color: var(--color-ink-soft);
+  font-size: 0.9375rem;
+}
+
+.report__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.report__grid > section {
+  min-width: 0;
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-surface-muted);
+}
+
+.report__grid h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--color-primary-strong);
+  font-size: 0.875rem;
+}
+
+.report__grid ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.report__grid p {
+  margin: 0;
+}
+
+.report__pair {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.report__pair p {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-weight: 700;
+}
+
+.report__pair p + p {
+  border: 1px solid #86efac;
+  background: var(--color-accent-soft);
+  color: #14532d;
+}
+
+.report__controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding-top: var(--space-2);
+}
+
+.error-boundary {
+  width: min(calc(100% - 2rem), 32rem);
+  margin: 4rem auto;
+  padding: var(--space-6);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .report__grid {
+    grid-template-columns: 1fr;
+  }
+}

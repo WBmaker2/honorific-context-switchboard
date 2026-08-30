@@ -37,7 +37,7 @@ describe("업데이트 내역 대화상자", () => {
     await user.click(screen.getByRole("button", { name: "업데이트 내역" }));
     const dialog = screen.getByRole("dialog", { name: "업데이트 내역" });
     const items = within(dialog).getAllByRole("listitem");
-    expect(items[0]).toHaveTextContent("2026-08-29");
+    expect(items[0]).toHaveTextContent("2026-08-30");
     expect(
       items.some((item) => item.textContent?.includes("구현 계획 확정")),
     ).toBe(true);

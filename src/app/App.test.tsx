@@ -5,6 +5,15 @@ import App from "./App";
 import { ErrorBoundary } from "./ErrorBoundary";
 
 describe("앱 셸", () => {
+  it("건너뛰기 링크가 학습 본문으로 이동할 수 있다", () => {
+    render(<App />);
+
+    expect(
+      screen.getByRole("link", { name: "본문으로 건너뛰기" }),
+    ).toHaveAttribute("href", "#main-content");
+    expect(screen.getByRole("main")).toHaveAttribute("id", "main-content");
+  });
+
   it("시작하면 첫 미션 제목으로 초점이 이동한다", async () => {
     const user = userEvent.setup();
     render(<App />);

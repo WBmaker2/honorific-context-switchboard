@@ -11,13 +11,13 @@ describe("입구 화면", () => {
       screen.getByText(/누구에게·어디에서·왜 말하는지/),
     ).toBeInTheDocument();
     expect(
-      screen.getByText("1. 수업 중에 선생님께 다시 설명 부탁하기"),
+      screen.getByText("수업 중에 선생님께 다시 설명 부탁하기"),
     ).toBeInTheDocument();
     expect(
-      screen.getByText("4. 학교 방송으로 복도 이동 안내하기"),
+      screen.getByText("학교 방송으로 복도 이동 안내하기"),
     ).toBeInTheDocument();
     expect(
-      screen.getByText("6. 모둠 활동에서 자료 정리 부탁하기"),
+      screen.getByText("모둠 활동에서 자료 정리 부탁하기"),
     ).toBeInTheDocument();
     expect(screen.getByText(/15~25분/)).toBeInTheDocument();
     expect(screen.getByText(/저장하지 않아요/)).toBeInTheDocument();

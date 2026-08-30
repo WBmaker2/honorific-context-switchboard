@@ -23,7 +23,9 @@ export function FeedbackPanel({
   return (
     <div className={`feedback feedback--${tone}`} role="status">
       <p className="feedback__title">
-        <span aria-hidden="true">{tone === "good" ? "✓" : "?"}</span>
+        <span className="feedback__icon" aria-hidden="true">
+          {tone === "good" ? "✓" : "?"}
+        </span>
         {title}
       </p>
       <ul className="feedback__list">
