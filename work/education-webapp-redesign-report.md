@@ -1,8 +1,9 @@
 # 말높임 상황 조정실 — 리디자인 실행 보고서
 
-> **상태:** 리디자인 구현·로컬 검증 완료
+> **상태:** 리디자인 구현·검증·GitHub Pages 배포 완료
 > **작성일:** 2026-08-30 (Asia/Seoul)
 > **대상:** `/Volumes/ External Drive 256G/Dev2/codex/honorific-context-switchboard`
+> **배포 커밋:** [`28081ca`](https://github.com/WBmaker2/honorific-context-switchboard/commit/28081ca625ec356b982c862a594360eec846f6db)
 
 ## 이번에 반영한 결과
 
@@ -22,6 +23,7 @@
 - 최종 감사: [education-webapp-redesign-final-audit.md](./education-webapp-redesign-final-audit.md)
 - 자산 기록: [education-webapp-redesign-assets.md](./education-webapp-redesign-assets.md)
 - 실행 계획: [education-webapp-redesign-plan.md](./education-webapp-redesign-plan.md)
+- 릴리스 증거: [education-webapp-redesign-release-evidence.md](./education-webapp-redesign-release-evidence.md)
 
 ## 검증 결과
 
@@ -42,5 +44,7 @@
 ## 이미지·배포 범위
 
 - 현재 환경의 `OPENAI_API_KEY`가 없어 `$imagegen` 새 이미지 생성은 실행하지 않았습니다. 기존 내부 제작 SVG 7개는 장식용·안전 자산으로 판정해 원본과 import를 유지했습니다. 상세 기록은 [education-webapp-redesign-assets.md](./education-webapp-redesign-assets.md)에 있습니다.
-- 커밋·푸시·배포·HVC 등록은 사용자가 요청하지 않아 실행하지 않았습니다. 따라서 이번 결과에 새 배포 주소는 없습니다.
+- 사용자의 후속 요청에 따라 `28081ca`를 `main`에 커밋·푸시했고, [GitHub Pages 배포 워크플로](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33294602200)와 [CI](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33294602152)가 모두 성공했습니다.
+- 공개 결과: [말높임 상황 조정실 바로 열기](https://wbmaker2.github.io/honorific-context-switchboard/). Pages API의 `build_type=workflow`, 공개 HTML `HTTP 200`, 제목·CSS·JS 자산 `HTTP 200`, 375px 모바일 렌더링을 확인했습니다.
+- HVC 등록은 이번 요청 범위에 포함되지 않아 실행하지 않았습니다. 위 공개 주소에서 결과물을 바로 확인하실 수 있습니다.
 - VoiceOver 구현·검증은 프로젝트 규칙에 따라 수행하지 않았습니다. 실제 Safari·태블릿·보조공학·교과 담당자 검토는 pending입니다.
