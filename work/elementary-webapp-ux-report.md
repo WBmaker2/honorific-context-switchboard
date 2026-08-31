@@ -56,4 +56,8 @@
 
 ## 릴리스 상태
 
-이번 점검 요청에는 커밋·푸시·배포가 포함되지 않아 로컬 변경과 검증까지만 진행했습니다. 기존 공개 배포는 [GitHub Pages](https://wbmaker2.github.io/honorific-context-switchboard/)에서 확인할 수 있으나, 이번 개선분은 아직 반영되지 않은 이전 배포입니다.
+별도 릴리스 요청에 따라 `8643a15` 기능 커밋과 `3cede5b` 문서 커밋을 `main`에 푸시했습니다. CI와 Pages 배포가 모두 성공했으며, 공개 배포본에서 제목·자산·320px 흐름·전체 학습자 E2E를 다시 확인했습니다.
+
+- CI: [33358115172](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115172)
+- GitHub Pages: [33358115212](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115212)
+- 공개 주소: [https://wbmaker2.github.io/honorific-context-switchboard/](https://wbmaker2.github.io/honorific-context-switchboard/)
