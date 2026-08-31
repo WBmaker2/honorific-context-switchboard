@@ -36,7 +36,7 @@ export function FitStep({
   return (
     <div className="workbench-step">
       <p className="step-instruction">
-        각 문장이 이 상황에 어떻게 맞는지 판단해 보세요.
+        각 문장을 읽고, 이 상황에 잘 맞는지 골라 보세요.
       </p>
       {focus.map(({ expression, fit }) => {
         const chosen = record.fitChoices[expression.id];

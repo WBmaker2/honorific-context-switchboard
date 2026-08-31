@@ -36,11 +36,11 @@ export function RepairStep({
       <h2 className="section-title">고쳐 쓰기</h2>
       <p className="step-instruction">{base.text}</p>
       <p>
-        이 문장은 이 고정 장면에서는 어색해요. 바꿀 블록을 하나 골라 자연스러운
+        이 문장은 이 상황에서는 어색해요. 바꿀 부분을 하나 골라 자연스러운
         표현으로 완성해 보세요.
       </p>
       <fieldset className="chip-group">
-        <legend>어떤 블록을 넣을까요?</legend>
+        <legend>어떤 부분을 바꿀까요?</legend>
         <ul className="chip-group__options">
           {mission.repairOptions.map((option) => (
             <li key={option.id}>
@@ -60,7 +60,7 @@ export function RepairStep({
         <>
           <article className="speech-card">
             <p className="speech-card__text">{resultExpression.text}</p>
-            <p className="speech-card__note">검수된 자연스러운 표현이에요.</p>
+            <p className="speech-card__note">이 상황에 잘 맞는 자연스러운 표현이에요.</p>
           </article>
           <FeedbackPanel
             tone="good"

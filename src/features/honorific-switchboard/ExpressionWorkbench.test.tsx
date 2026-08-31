@@ -79,12 +79,12 @@ function renderAt(step: DriveStep, missionIndex = 0) {
 }
 
 describe("상황판 단계", () => {
-  it("관계와 장소를 모두 확인해야 상황에 대어 보기가 활성화된다", async () => {
+  it("관계와 장소를 모두 확인해야 이 상황에 맞춰 보기가 활성화된다", async () => {
     const user = userEvent.setup();
     renderAt("CONTEXT");
     const mission = missions[0];
 
-    const confirmButton = screen.getByRole("button", { name: "상황에 대어 보기" });
+    const confirmButton = screen.getByRole("button", { name: "이 상황에 맞춰 보기" });
     expect(confirmButton).toBeDisabled();
 
     await user.click(screen.getByRole("button", { name: relationLabels[mission.relation] }));
@@ -145,19 +145,19 @@ describe("표현 비교 단계", () => {
     const wrong = mission.compareQuestion.choices.find((choice) => !choice.correct);
     if (!wrong) throw new Error("오답 진술 없음");
     await user.click(screen.getByRole("button", { name: wrong.text }));
-    expect(screen.getByRole("status")).toHaveTextContent("다시 나란히");
+    expect(screen.getByRole("status")).toHaveTextContent("다른 답을 골라");
 
     const correct = mission.compareQuestion.choices.find((choice) => choice.correct);
     if (!correct) throw new Error("정답 진술 없음");
     await user.click(screen.getByRole("button", { name: correct.text }));
     await user.click(screen.getByRole("button", { name: "다음" }));
     expect(
-      screen.getByText("각 문장이 이 상황에 어떻게 맞는지 판단해 보세요."),
+      screen.getByText("각 문장을 읽고, 이 상황에 잘 맞는지 골라 보세요."),
     ).toBeInTheDocument();
   });
 });
 
-describe("적합성 판단 단계", () => {
+describe("상황에 맞는지 살펴보기 단계", () => {
   it("어색한 표현과 뜻이 바뀐 표현을 각각 분류해야 진행한다", async () => {
     const user = userEvent.setup();
     renderAt("FIT");
@@ -177,8 +177,8 @@ describe("적합성 판단 단계", () => {
   });
 });
 
-describe("수정판 단계", () => {
-  it("블록을 하나 고르면 검수된 수정 문장을 보여 주고 필수 버튼으로 진행한다", async () => {
+describe("고쳐 보기 단계", () => {
+  it("바꿀 부분을 하나 고르면 자연스러운 수정 문장을 보여 주고 필수 버튼으로 진행한다", async () => {
     const user = userEvent.setup();
     renderAt("REPAIR");
     const mission = missions[0];
@@ -190,6 +190,10 @@ describe("수정판 단계", () => {
 
     await user.click(screen.getByRole("button", { name: option.chosenBlock }));
     expect(screen.getByText(result.text)).toBeInTheDocument();
+    expect(screen.getByText("어떤 부분을 바꿀까요?")).toBeInTheDocument();
+    expect(
+      screen.getByText("이 상황에 잘 맞는 자연스러운 표현이에요."),
+    ).toBeInTheDocument();
     expect(confirmButton).toBeEnabled();
     expect(confirmButton.className).toContain("gi-pulse");
 

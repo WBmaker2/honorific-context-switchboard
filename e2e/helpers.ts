@@ -30,7 +30,7 @@ export async function completeMission(
   await page
     .getByRole("button", { name: settingLabels[mission.setting], exact: true })
     .click();
-  await page.getByRole("button", { name: "상황에 대어 보기" }).click();
+  await page.getByRole("button", { name: "이 상황에 맞춰 보기" }).click();
   await page
     .getByRole("button", { name: goalLabels[mission.speechGoal], exact: true })
     .click();
@@ -69,7 +69,7 @@ export async function driveToRepairStep(
   await page
     .getByRole("button", { name: settingLabels[mission.setting], exact: true })
     .click();
-  await page.getByRole("button", { name: "상황에 대어 보기" }).click();
+  await page.getByRole("button", { name: "이 상황에 맞춰 보기" }).click();
   await page
     .getByRole("button", { name: goalLabels[mission.speechGoal], exact: true })
     .click();

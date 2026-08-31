@@ -61,9 +61,9 @@ describe("전 화면 자동 접근성", () => {
         await chooseCompare(user, index);
         await expectNoSeriousViolations(`표현 비교 ${index + 1}`);
         await classifyFits(user, index);
-        await expectNoSeriousViolations(`적합성 판단 ${index + 1}`);
+        await expectNoSeriousViolations(`상황에 맞는지 살펴보기 ${index + 1}`);
         await doRepair(user, index);
-        await expectNoSeriousViolations(`수정판 ${index + 1}`);
+        await expectNoSeriousViolations(`고쳐 보기 ${index + 1}`);
         await finishMission(user);
       }
 

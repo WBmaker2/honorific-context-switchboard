@@ -42,8 +42,8 @@ export const fitLabels: Readonly<Record<Fit, string>> = {
 export const fitHelps: Readonly<Record<Fit, string>> = {
   appropriate: "관계와 장소, 말하기 목적에 어울려요.",
   "possible-but-awkward":
-    "말하는 사람의 예절 문제가 아니라, 이 고정 장면에서의 말투가 어울리지 않는 거예요.",
-  "role-mismatch": "부탁이나 안내가 명령 같은 다른 뜻으로 바뀌었어요.",
+    "사람의 예절을 평가하는 게 아니라, 이 상황에 이 말투가 어울리는지 살펴보는 거예요.",
+  "role-mismatch": "부탁이나 안내가 명령처럼 들리는 다른 뜻으로 바뀌었어요.",
 };
 
 export const missionTitles: Readonly<Record<string, string>> = {
@@ -56,10 +56,10 @@ export const missionTitles: Readonly<Record<string, string>> = {
 };
 
 export const stepLabels: Readonly<Record<string, string>> = {
-  CONTEXT: "상황판",
+  CONTEXT: "상황 살펴보기",
   GOAL: "말하기 목적",
   COMPARE: "표현 비교",
-  FIT: "적합성 판단",
-  REPAIR: "수정판",
+  FIT: "상황에 맞는지 살펴보기",
+  REPAIR: "고쳐 보기",
   ALTERNATIVES: "다른 표현",
 };

@@ -104,6 +104,21 @@ export function LearningReport({ state, onRestart }: LearningReportProps) {
           </article>
         );
       })}
+      <aside
+        className="report__next-step"
+        aria-labelledby="report-next-step-title"
+      >
+        <p className="eyebrow">다음에 해 볼 일</p>
+        <h2 id="report-next-step-title">
+          말하기 전에 세 가지를 먼저 떠올려 보세요.
+        </h2>
+        <ol>
+          <li>누구에게 말하나요?</li>
+          <li>어디에서 말하나요?</li>
+          <li>무엇을 하려고 말하나요?</li>
+        </ol>
+        <p>세 가지를 생각한 뒤, 상황에 맞는 표현을 골라 보세요.</p>
+      </aside>
       <div className="report__controls no-print">
         <ActionButton variant="primary" onClick={() => window.print()}>
           인쇄하기

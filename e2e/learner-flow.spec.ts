@@ -35,7 +35,7 @@ test.describe("학습자 흐름", () => {
       .first()
       .click();
     await page.getByRole("button", { name: "운동장" }).click();
-    await page.getByRole("button", { name: "상황에 대어 보기" }).click();
+    await page.getByRole("button", { name: "이 상황에 맞춰 보기" }).click();
     await page
       .getByRole("button", { name: goalLabels[mission.speechGoal] })
       .click();
@@ -93,6 +93,11 @@ test.describe("학습자 흐름", () => {
     await expect(page.getByText(/등급/)).toHaveCount(0);
     await expect(
       page.getByText(/점수나 순위가 아니라/),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("complementary", {
+        name: "말하기 전에 세 가지를 먼저 떠올려 보세요.",
+      }),
     ).toBeVisible();
   });
 });

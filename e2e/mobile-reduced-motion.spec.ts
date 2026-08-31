@@ -22,7 +22,7 @@ test.describe("작은 화면과 글자 확대", () => {
 
     await page.getByRole("button", { name: "활동 시작하기" }).click();
     await expect(
-      page.getByRole("button", { name: "상황에 대어 보기" }),
+      page.getByRole("button", { name: "이 상황에 맞춰 보기" }),
     ).toBeVisible();
     await expectNoHorizontalOverflow(page);
   });
@@ -45,7 +45,7 @@ test.describe("축소 모션", () => {
   test("말풍선 전환과 gi-pulse 애니메이션이 제거된다", async ({ page }) => {
     await page.goto("./");
     await page.getByRole("button", { name: "활동 시작하기" }).click();
-    const pulseButton = page.getByRole("button", { name: "상황에 대어 보기" });
+    const pulseButton = page.getByRole("button", { name: "이 상황에 맞춰 보기" });
     await expect(pulseButton).toBeVisible();
     const animationName = await pulseButton.evaluate(
       (element) => getComputedStyle(element).animationName,

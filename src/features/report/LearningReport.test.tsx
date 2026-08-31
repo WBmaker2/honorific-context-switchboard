@@ -58,6 +58,13 @@ describe("대화 기록", () => {
 
     // 다른 표현: 검수된 복수 표현이 노출된다.
     expect(screen.getByText("같이 읽어 볼래?")).toBeInTheDocument();
+
+    expect(
+      screen.getByRole("complementary", {
+        name: "말하기 전에 세 가지를 먼저 떠올려 보세요.",
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("말하기 전에 세 가지를 먼저 떠올려 보세요.")).toBeInTheDocument();
   });
 
   it("사람을 예절 점수·등급·순위로 평가하지 않는다", () => {

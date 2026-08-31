@@ -35,10 +35,6 @@
   outline-offset: 3px;
 }
 
-body {
-  min-width: 320px;
-}
-
 button,
 a {
   cursor: pointer;

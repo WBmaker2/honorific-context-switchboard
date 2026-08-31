@@ -29,7 +29,7 @@ test.describe("키보드 전용 조작", () => {
     await page.keyboard.press(" ");
     await expect(settingChip).toHaveAttribute("aria-pressed", "true");
 
-    await page.getByRole("button", { name: "상황에 대어 보기" }).press("Enter");
+    await page.getByRole("button", { name: "이 상황에 맞춰 보기" }).press("Enter");
 
     // 말하기 목적
     await page.getByRole("button", { name: "부탁하기" }).press("Enter");
@@ -41,7 +41,7 @@ test.describe("키보드 전용 조작", () => {
       .press("Enter");
     await page.getByRole("button", { name: "다음" }).press("Enter");
 
-    // 적합성 판단: 두 문장 각각
+    // 상황에 맞는지 살펴보기: 두 문장 각각
     const awkwardGroup = page.getByRole("group", {
       name: "선생님, 다시 설명해요.",
     });

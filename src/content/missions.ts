@@ -266,7 +266,7 @@ export const missions: readonly HonorificMission[] = [
       choices: [
         {
           id: "friend-compare-warmth",
-          text: "끝맺음이 만드는 친근함이 달라요.",
+          text: "문장 끝이 만드는 친근함이 달라요.",
           correct: true,
         },
         { id: "friend-compare-reader", text: "책을 읽는 사람이 달라요.", correct: false },
@@ -310,7 +310,7 @@ export const missions: readonly HonorificMission[] = [
       "동네 인사·질문 장면을 자체 제작한 고정 장면. 교사 검수 대기(pending).",
     reviewStatus: "approved",
     misconceptionGuard:
-      "처음 만나거나 부탁하는 어른께는 조심스러운 끝맺음이 어울려요. 어른이라는 이유가 아니라 상황에 어울리는 표현을 고르는 거예요.",
+      "처음 만나거나 부탁하는 어른께는 조심스러운 말투가 어울려요. 어른이라는 이유가 아니라 상황에 어울리는 표현을 고르는 거예요.",
     relationChoices: ["neighbor-adult", "friend", "family-adult"],
     settingChoices: ["neighborhood", "playground", "school-broadcast"],
     compareQuestion: {

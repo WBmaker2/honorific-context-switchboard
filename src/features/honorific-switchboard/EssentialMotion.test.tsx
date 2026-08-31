@@ -18,9 +18,9 @@ function Harness({ initial }: { readonly initial: SessionState }) {
 }
 
 describe("필수 다음 행동의 gi-pulse", () => {
-  it("상황에 대어 보기 버튼에만 맥박이 붙는다", () => {
+  it("이 상황에 맞춰 보기 버튼에만 맥박이 붙는다", () => {
     render(createElement(Harness, { initial: startedState() }));
-    expect(screen.getByRole("button", { name: "상황에 대어 보기" }).className).toContain(
+    expect(screen.getByRole("button", { name: "이 상황에 맞춰 보기" }).className).toContain(
       "gi-pulse",
     );
   });
@@ -31,7 +31,7 @@ describe("필수 다음 행동의 gi-pulse", () => {
     render(createElement(Harness, { initial: startedState() }));
     await ue.click(screen.getByRole("button", { name: "선생님" }));
     await ue.click(screen.getByRole("button", { name: "교실" }));
-    await ue.click(screen.getByRole("button", { name: "상황에 대어 보기" }));
+    await ue.click(screen.getByRole("button", { name: "이 상황에 맞춰 보기" }));
     expect(screen.getByRole("button", { name: "다음" }).className).not.toContain(
       "gi-pulse",
     );

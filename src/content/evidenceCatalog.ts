@@ -23,50 +23,50 @@ export const evidenceCatalog: Readonly<Record<string, string>> = {
   "evidence.goal.suggest": "이 장면의 목적은 제안하기예요.",
   "evidence.goal.ask": "이 장면의 목적은 물어보기예요.",
   "evidence.goal.announce": "이 장면의 목적은 알리기예요.",
-  "evidence.goal.retry": "말하기 목적을 다시 생각해 볼까요?",
+  "evidence.goal.retry": "말하기 목적을 다시 생각하고, 다른 답을 골라 보세요.",
 
   // 적합성
   "evidence.fit.appropriate":
     "관계와 장소, 말하기 목적에 어울리는 표현이에요.",
   "evidence.fit.awkward":
-    "뜻은 통하지만 이 상황의 말투와는 어울리지 않아요. 사람의 예절 문제가 아니라 상황과 말투가 안 맞는 거예요.",
+    "뜻은 통하지만 이 상황의 말투와는 어울리지 않아요. 사람의 예절을 평가하는 게 아니라, 이 상황에 이 말투가 어울리는지 살펴보는 거예요.",
   "evidence.fit.mismatch":
-    "부탁이나 안내가 명령 따위 다른 뜻으로 바뀌었어요.",
+    "부탁이나 안내가 명령처럼 들리는 다른 뜻으로 바뀌었어요.",
   "evidence.hold.not-reviewed":
-    "이 표현은 이 상황에 대해 아직 판단하지 않아요. 검수된 표현만 살펴봐요.",
-  "evidence.compare.retry": "두 문장을 다시 나란히 읽어 볼까요?",
-  "evidence.choice.retry": "이 상황의 정보를 다시 확인하고 골라 볼까요?",
+    "이 표현은 이 상황에서 아직 살펴보지 않았어요. 확인할 수 있는 표현만 살펴봐요.",
+  "evidence.compare.retry": "두 문장을 다시 읽고, 다른 답을 골라 보세요.",
+  "evidence.choice.retry": "상황 정보를 다시 확인하고, 다른 답을 골라 보세요.",
 
   // 수정
   "evidence.repair.done":
-    "고른 블록을 바꿔 검수된 자연스러운 표현을 만들었어요.",
-  "evidence.repair.retry": "바꿀 블록을 다시 골라 볼까요?",
+    "고른 부분을 바꿔 이 상황에 잘 맞는 자연스러운 표현을 만들었어요.",
+  "evidence.repair.retry": "바꿀 부분을 다시 골라 볼까요?",
 
-  // 낱말·끝맺음 featureTags
-  "evidence.tag.ending-polite-request": "끝맺음『해 주세요』가 부탁을 공손하게 만들어요.",
+  // 낱말·문장 끝 featureTags
+  "evidence.tag.ending-polite-request": "문장 끝『해 주세요』가 부탁을 공손하게 만들어요.",
   "evidence.tag.ending-polite-question":
-    "끝맺음『~주실 수 있나요?』가 정중한 질문을 만들어요.",
+    "문장 끝『~주실 수 있나요?』가 정중한 질문을 만들어요.",
   "evidence.tag.ending-flat-statement":
-    "끝맺음『~해요』는 설명하는 말투라 부탁 느낌이 약해요.",
-  "evidence.tag.ending-command": "끝맺음『~해』는 명령처럼 들려요.",
-  "evidence.tag.ending-casual-suggest": "끝맺음『~자』는 친한 사이의 제안이에요.",
-  "evidence.tag.ending-casual-invite": "끝맺음『~볼래?』는 친한 사이의 권하는 물음이에요.",
+    "문장 끝『~해요』는 설명하는 말투라 부탁 느낌이 약해요.",
+  "evidence.tag.ending-command": "문장 끝『~해』는 명령처럼 들려요.",
+  "evidence.tag.ending-casual-suggest": "문장 끝『~자』는 친한 사이의 제안이에요.",
+  "evidence.tag.ending-casual-invite": "문장 끝『~볼래?』는 친한 사이의 권하는 물음이에요.",
   "evidence.tag.ending-casual-question":
-    "끝맺음『~예요?』는 친한 사이의 편한 물음이에요.",
+    "문장 끝『~예요?』는 친한 사이의 편한 물음이에요.",
   "evidence.tag.ending-formal-question":
-    "끝맺음『~하시겠습니까?』는 아주 격식 있는 공식 질문이에요.",
+    "문장 끝『~하시겠습니까?』는 아주 격식 있는 공식 질문이에요.",
   "evidence.tag.ending-public-request":
-    "끝맺음『~해 주세요』가 여러 사람을 향한 공손한 안내를 만들어요.",
+    "문장 끝『~해 주세요』가 여러 사람을 향한 공손한 안내를 만들어요.",
   "evidence.tag.ending-public-formal":
-    "끝맺음『~바랍니다』가 공식 안내의 격식을 만들어요.",
+    "문장 끝『~바랍니다』가 공식 안내의 격식을 만들어요.",
   "evidence.tag.ending-friendly-invite":
-    "끝맺음『갈까요?』는 함께 있는 친구에게 쓰는 말투예요.",
+    "문장 끝『갈까요?』는 함께 있는 친구에게 쓰는 말투예요.",
   "evidence.tag.ending-honorific-question":
-    "끝맺음『~하셨어요?』는 어른께 쓰는 높임 물음이에요.",
+    "문장 끝『~하셨어요?』는 어른께 쓰는 높임 물음이에요.",
   "evidence.tag.ending-polite-offer":
-    "끝맺음『~줄래?』『~될까?』는 친한 사이의 다정한 부탁이에요.",
+    "문장 끝『~줄래?』『~될까?』는 친한 사이의 다정한 부탁이에요.",
   "evidence.tag.ending-prohibition":
-    "끝맺음『가지 마세요』는 하지 말라는 금지 말이에요.",
+    "문장 끝『가지 마세요』는 하지 말라는 금지 말이에요.",
   "evidence.tag.vocab-honorific-meal":
     "낱말『식사하다·진지·드시다』는 어른께 쓰는 높임 낱말이에요.",
   "evidence.tag.vocab-plain-meal":

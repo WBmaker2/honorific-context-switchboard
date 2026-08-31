@@ -31,7 +31,7 @@ export async function chooseGoal(
   user: UserEvent,
   missionIndex: number,
 ): Promise<void> {
-  await user.click(screen.getByRole("button", { name: "상황에 대어 보기" }));
+  await user.click(screen.getByRole("button", { name: "이 상황에 맞춰 보기" }));
   await user.click(
     screen.getByRole("button", { name: goalLabels[missions[missionIndex].speechGoal] }),
   );

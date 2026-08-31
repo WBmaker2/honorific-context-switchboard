@@ -101,7 +101,7 @@ export function ContextStep({
           disabled={!ready}
           onClick={() => dispatch({ type: "NEXT" })}
         >
-          상황에 대어 보기
+          이 상황에 맞춰 보기
         </ActionButton>
       </div>
     </div>
