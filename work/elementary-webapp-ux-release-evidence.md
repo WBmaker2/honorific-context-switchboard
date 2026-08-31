@@ -4,14 +4,15 @@
 - 저장소: [WBmaker2/honorific-context-switchboard](https://github.com/WBmaker2/honorific-context-switchboard)
 - 배포 브랜치: `main`
 - 기능 커밋: [`8643a15`](https://github.com/WBmaker2/honorific-context-switchboard/commit/8643a15)
-- 문서·증거 커밋: [`3cede5b`](https://github.com/WBmaker2/honorific-context-switchboard/commit/3cede5b)
+- UX 문서·캡처 커밋: [`3cede5b`](https://github.com/WBmaker2/honorific-context-switchboard/commit/3cede5b)
+- 릴리스 증거 최초 기록 커밋: [`dec4202`](https://github.com/WBmaker2/honorific-context-switchboard/commit/dec4202)
 
 ## 자동 릴리스
 
 | 항목 | 결과 |
 | --- | --- |
-| CI | [33358115172](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115172) — success |
-| GitHub Pages | [33358115212](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115212) — success |
+| CI | [33358319658](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358319658) — success |
+| GitHub Pages | [33358319665](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358319665) — success |
 | 공개 주소 | [https://wbmaker2.github.io/honorific-context-switchboard/](https://wbmaker2.github.io/honorific-context-switchboard/) |
 
 ## 공개 확인

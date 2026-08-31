@@ -56,8 +56,8 @@
 
 ## 릴리스 상태
 
-별도 릴리스 요청에 따라 `8643a15` 기능 커밋과 `3cede5b` 문서 커밋을 `main`에 푸시했습니다. CI와 Pages 배포가 모두 성공했으며, 공개 배포본에서 제목·자산·320px 흐름·전체 학습자 E2E를 다시 확인했습니다.
+별도 릴리스 요청에 따라 `8643a15` 기능 커밋, `3cede5b` UX 증거 커밋, `dec4202` 릴리스 증거 커밋을 `main`에 푸시했습니다. CI와 Pages 배포가 모두 성공했으며, 공개 배포본에서 제목·자산·320px 흐름·전체 학습자 E2E를 다시 확인했습니다.
 
-- CI: [33358115172](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115172)
-- GitHub Pages: [33358115212](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358115212)
+- CI: [33358319658](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358319658)
+- GitHub Pages: [33358319665](https://github.com/WBmaker2/honorific-context-switchboard/actions/runs/33358319665)
 - 공개 주소: [https://wbmaker2.github.io/honorific-context-switchboard/](https://wbmaker2.github.io/honorific-context-switchboard/)
