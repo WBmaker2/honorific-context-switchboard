@@ -13,23 +13,23 @@
 
 | 역할 | 런타임 상태 | 실제 `SKILL.md` | 읽은 시점 | 비고 |
 |---|---|---|---|---|
-| 상위 오케스트레이션 | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 | 전체 실행 계약 확인 |
-| `$impeccable` | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 2026-08-30 | `context.mjs` 1회 실행, `new-work.md`·`critique.md`·`audit.md` 확인 |
-| `$ui-ux-pro-max` | available via explicit user invocation | `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 | 사용자가 직접 제공한 경로를 읽고 739줄 전체와 검색 스크립트·Python 3.14.7을 확인함 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 | 기존 스택 보존·점진적 수정 규칙 확인 |
-| `$imagegen` | available | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` | 2026-08-30 | 생성·검토·버전 자산 규칙 확인 |
+| 상위 오케스트레이션 | available | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 | 전체 실행 계약 확인 |
+| `$impeccable` | available | `~/.codex/skills/impeccable/SKILL.md` | 2026-08-30 | `context.mjs` 1회 실행, `new-work.md`·`critique.md`·`audit.md` 확인 |
+| `$ui-ux-pro-max` | available via explicit user invocation | `~/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 | 사용자가 직접 제공한 경로를 읽고 739줄 전체와 검색 스크립트·Python 3.14.7을 확인함 |
+| `$redesign-existing-projects` | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 | 기존 스택 보존·점진적 수정 규칙 확인 |
+| `$imagegen` | available | `~/.codex/skills/imagegen/SKILL.md` | 2026-08-30 | 생성·검토·버전 자산 규칙 확인 |
 
 Stage 0은 다음 명령으로 수행했으며 exit `0`입니다.
 
 ```text
-python3 /Users/kimhongnyeon/.codex/skills/education-webapp-redesign/scripts/stage0_bootstrap.py \
-  --manifest /Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/stage-0-resources.json \
+python3 ~/.codex/skills/education-webapp-redesign/scripts/stage0_bootstrap.py \
+  --manifest ~/.codex/skills/education-webapp-redesign/references/stage-0-resources.json \
   --mode check --scope user --offline \
   --project-root '/Volumes/ External Drive 256G/Dev2/codex/honorific-context-switchboard' \
   --report '/Volumes/ External Drive 256G/Dev2/codex/honorific-context-switchboard/work/education-webapp-redesign-stage0-report.md'
 ```
 
-Stage 0 보고서는 [education-webapp-redesign-stage0-report.md](./education-webapp-redesign-stage0-report.md)에 있습니다. 당시 활성 목록에는 `$ui-ux-pro-max`가 보이지 않아 구현을 보류했지만, 사용자가 `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 직접 호출해 주셨습니다. 해당 문서를 전체 확인하고 `scripts/search.py`를 사용할 수 있음을 검증했으므로, 이 계획의 초기 감사부터 작업을 재개합니다.
+Stage 0 보고서는 [education-webapp-redesign-stage0-report.md](./education-webapp-redesign-stage0-report.md)에 있습니다. 당시 활성 목록에는 `$ui-ux-pro-max`가 보이지 않아 구현을 보류했지만, 사용자가 `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 직접 호출해 주셨습니다. 해당 문서를 전체 확인하고 `scripts/search.py`를 사용할 수 있음을 검증했으므로, 이 계획의 초기 감사부터 작업을 재개합니다.
 
 `$impeccable context.mjs --target src/app/App.tsx` 결과에서는 `PRODUCT.md`와 `DESIGN.md`가 없고 기존 시각 구현은 존재한다고 확인되었습니다. 새 시각 세계를 확정하기 전 기존 README·구현 계획을 제품 진실의 입력으로 정리하고, 필요한 경우 Impeccable의 `init` 흐름에서 한 번 확인받습니다.
 
@@ -226,4 +226,4 @@ npm run test:e2e
 
 ## 11. 재개 조건
 
-사용자가 직접 호출한 `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`와 `scripts/search.py`를 확인하여 재개 조건을 충족했습니다. 초기 감사·디자인 시스템·구현·검증·커밋·푸시·GitHub Pages 배포까지 완료했으며, 현재 남은 것은 사용자의 실제 Safari/태블릿/보조공학·교과 검토입니다. 기존 기능·콘텐츠·자산·의존성은 리디자인 범위를 벗어나 임의로 바꾸지 않았습니다. 상세 배포 증거는 [education-webapp-redesign-release-evidence.md](./education-webapp-redesign-release-evidence.md)에 있습니다.
+사용자가 직접 호출한 `~/.agents/skills/ui-ux-pro-max/SKILL.md`와 `scripts/search.py`를 확인하여 재개 조건을 충족했습니다. 초기 감사·디자인 시스템·구현·검증·커밋·푸시·GitHub Pages 배포까지 완료했으며, 현재 남은 것은 사용자의 실제 Safari/태블릿/보조공학·교과 검토입니다. 기존 기능·콘텐츠·자산·의존성은 리디자인 범위를 벗어나 임의로 바꾸지 않았습니다. 상세 배포 증거는 [education-webapp-redesign-release-evidence.md](./education-webapp-redesign-release-evidence.md)에 있습니다.

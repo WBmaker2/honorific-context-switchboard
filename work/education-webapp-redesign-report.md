@@ -7,7 +7,7 @@
 
 ## 이번에 반영한 결과
 
-- 사용자가 직접 호출한 `$ui-ux-pro-max`(`/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`)를 전체 확인하고 `--design-system` 및 `ux`·`typography`·`react`·`style`·`product` 검색을 실행했습니다.
+- 사용자가 직접 호출한 `$ui-ux-pro-max`(`~/.agents/skills/ui-ux-pro-max/SKILL.md`)를 전체 확인하고 `--design-system` 및 `ux`·`typography`·`react`·`style`·`product` 검색을 실행했습니다.
 - 검색 결과를 [design-system/MASTER.md](../design-system/MASTER.md)에 저장했습니다. 인디고 기반 학습 색상, 진행용 그린, 한국어 가독성, 명시적 focus, 최소 44px 터치 목표, subtle motion을 채택했습니다.
 - 초기 화면의 P1 문제였던 긴 단일 카드·하단 CTA·중복 번호를 해결했습니다. 목표/CTA/예상 시간을 hero 영역에 먼저 보여 주고, 여섯 미션과 기록 안내를 보조 영역으로 분리했습니다.
 - 앱 셸에 skip link와 `main#main-content`를 추가하고, 좁은 화면 헤더 도구를 안정적인 보조 행으로 구성했습니다.
